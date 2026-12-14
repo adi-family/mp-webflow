@@ -1,0 +1,6 @@
+name = "Webflow"
+description = "Webflow's official remote MCP server — manage sites, CMS collections, items, pages, and publishing."
+
+[transport]
+kind = "http"
+url = "https://mcp.webflow.com/mcp"
